@@ -23,9 +23,6 @@ import (
 	"ofam.dev/oden"
 )
 
-// Version is o-csv's version.
-const Version = "0.2.0"
-
 func main() { os.Exit(run(os.Args[1:], os.Stdout, os.Stderr)) }
 
 // run dispatches through the uniform Ochazuke v2 / Oden v2 CLI shell while

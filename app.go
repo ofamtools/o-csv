@@ -424,7 +424,9 @@ var unusedMotions = []string{"motion.word.next", "motion.word.prev", "motion.wor
 func standard(mode string) []core.Binding {
 	var out []core.Binding
 	for _, bd := range core.StandardBindings(mode) {
-		if !slices.Contains(unusedMotions, bd.Command) {
+		// ctrl+e stays edit.toggle in normal mode, so the grid has no scroll rows.
+		scroll := mode == "normal" && (bd.Command == "motion.scroll.down" || bd.Command == "motion.scroll.up")
+		if !slices.Contains(unusedMotions, bd.Command) && !scroll {
 			out = append(out, bd)
 		}
 	}
@@ -638,6 +640,9 @@ func newEngine(env *Env) *core.Engine {
 		scoped("files", id, env.filesCmd)
 		scoped("help", id, env.helpScroll)
 		scoped("form", id, env.formCmd)
+	}
+	for _, id := range []string{"motion.scroll.down", "motion.scroll.up"} {
+		scoped("help", id, env.helpScroll)
 	}
 	for _, id := range []string{"motion.left", "motion.right", "motion.start", "motion.end"} {
 		scoped("grid", id, env.colMotion)
@@ -1176,9 +1181,9 @@ func (env *Env) helpScroll(s core.State, a *App, c core.Command) (core.State, []
 	page := max(s.Height*85/100-2, 1)
 	n := c.Times()
 	switch c.ID {
-	case "motion.down":
+	case "motion.down", "motion.scroll.down":
 		off += n
-	case "motion.up":
+	case "motion.up", "motion.scroll.up":
 		off -= n
 	case "motion.top":
 		off = 0
