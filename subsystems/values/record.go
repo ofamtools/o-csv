@@ -44,7 +44,7 @@ func (r Record) Rewrite(properties []Property) Record {
 func replaceProperty(properties []Property, value Property) []Property {
 	for i, p := range properties {
 		if p.ID() == value.ID() {
-			properties[i] = value
+			properties[i] = p.Bind(value.Value())
 			return properties
 		}
 	}
