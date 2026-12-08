@@ -28,7 +28,7 @@ func (p *SortPlan) compare(a, b values.RowID) int {
 	left, _ := p.source.Cell(a, p.order.Column())
 	right, _ := p.source.Cell(b, p.order.Column())
 	result := CompareCells(left.Text(), right.Text())
-	if p.order.Direction() == "desc" {
+	if p.order.Direction() == "desc" || p.order.Direction() == "descending" {
 		return -result
 	}
 	return result

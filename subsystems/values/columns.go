@@ -27,7 +27,7 @@ func (c Columns) At(index int) (Property, bool) {
 }
 func (c Columns) Resolve(name string) (ColumnID, error) {
 	for _, p := range c.properties {
-		if p.Label() == name {
+		if p.ID() == name || p.Label() == name {
 			return NewColumnID(p.ID()), nil
 		}
 	}

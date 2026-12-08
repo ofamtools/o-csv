@@ -1,0 +1,2827 @@
+[
+  {
+    "kind": "verb",
+    "id": "filter.all",
+    "properties": {
+      "id": "filter.all",
+      "description": "Filter rows across all columns",
+      "adapter": "filter.all",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "filter.column",
+    "properties": {
+      "id": "filter.column",
+      "description": "Filter rows by the active column",
+      "adapter": "filter.column",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "filter.mode.cycle",
+    "properties": {
+      "id": "filter.mode.cycle",
+      "description": "Cycle the filter match mode: substring, fuzzy, regex",
+      "adapter": "filter.mode.cycle",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "filter.clear",
+    "properties": {
+      "id": "filter.clear",
+      "description": "Clear the filter",
+      "adapter": "filter.clear",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "sort.cycle",
+    "properties": {
+      "id": "sort.cycle",
+      "description": "Sort by the active column: ascending, descending, file order",
+      "adapter": "sort.cycle",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "group.toggle",
+    "properties": {
+      "id": "group.toggle",
+      "description": "Group rows by the active column (again: ungroup)",
+      "adapter": "group.toggle",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "group.collapse",
+    "properties": {
+      "id": "group.collapse",
+      "description": "Collapse or expand the focused group",
+      "adapter": "group.collapse",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "column.hide",
+    "properties": {
+      "id": "column.hide",
+      "description": "Hide the active column",
+      "adapter": "column.hide",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "column.show.all",
+    "properties": {
+      "id": "column.show.all",
+      "description": "Show all hidden columns",
+      "adapter": "column.show.all",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "detail.toggle",
+    "properties": {
+      "id": "detail.toggle",
+      "description": "Show or hide the row detail pane",
+      "adapter": "detail.toggle",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "split.grow",
+    "properties": {
+      "id": "split.grow",
+      "description": "Widen the grid next to the detail pane",
+      "adapter": "split.grow",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "split.shrink",
+    "properties": {
+      "id": "split.shrink",
+      "description": "Narrow the grid next to the detail pane",
+      "adapter": "split.shrink",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "split.reset",
+    "properties": {
+      "id": "split.reset",
+      "description": "Reset the detail split",
+      "adapter": "split.reset",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "detail.scroll.down",
+    "properties": {
+      "id": "detail.scroll.down",
+      "description": "Scroll the row detail pane down",
+      "adapter": "detail.scroll.down",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "detail.scroll.up",
+    "properties": {
+      "id": "detail.scroll.up",
+      "description": "Scroll the row detail pane up",
+      "adapter": "detail.scroll.up",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "yank.cell",
+    "properties": {
+      "id": "yank.cell",
+      "description": "Copy the active cell",
+      "adapter": "yank.cell",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "yank.row",
+    "properties": {
+      "id": "yank.row",
+      "description": "Copy the focused row as CSV (hidden columns included)",
+      "adapter": "yank.row",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "file.open",
+    "properties": {
+      "id": "file.open",
+      "description": "Browse for a CSV, TSV or PSV file to open",
+      "adapter": "file.open",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "palette.open",
+    "properties": {
+      "id": "palette.open",
+      "description": "Open the command palette",
+      "adapter": "palette.open",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "help.open",
+    "properties": {
+      "id": "help.open",
+      "description": "Show the active key bindings",
+      "adapter": "help.open",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "edit.toggle",
+    "properties": {
+      "id": "edit.toggle",
+      "description": "Toggle edit interaction mode",
+      "adapter": "edit.toggle",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "edit.row",
+    "properties": {
+      "id": "edit.row",
+      "description": "Edit the focused row in a form",
+      "adapter": "edit.row",
+      "tags": [
+        "editing"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "edit.insert",
+    "properties": {
+      "id": "edit.insert",
+      "description": "Insert a blank row below the focused row",
+      "adapter": "edit.insert",
+      "tags": [
+        "editing"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "edit.delete",
+    "properties": {
+      "id": "edit.delete",
+      "description": "Delete the focused row",
+      "adapter": "edit.delete",
+      "tags": [
+        "editing"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "edit.upper",
+    "properties": {
+      "id": "edit.upper",
+      "description": "Upper-case the active cell",
+      "adapter": "edit.upper",
+      "tags": [
+        "editing"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "edit.lower",
+    "properties": {
+      "id": "edit.lower",
+      "description": "Lower-case the active cell",
+      "adapter": "edit.lower",
+      "tags": [
+        "editing"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "edit.title",
+    "properties": {
+      "id": "edit.title",
+      "description": "Title-case the active cell",
+      "adapter": "edit.title",
+      "tags": [
+        "editing"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "history.undo",
+    "properties": {
+      "id": "history.undo",
+      "description": "Undo the last change",
+      "adapter": "history.undo",
+      "tags": [
+        "editing"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "history.redo",
+    "properties": {
+      "id": "history.redo",
+      "description": "Redo the last undone change",
+      "adapter": "history.redo",
+      "tags": [
+        "editing"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "file.save",
+    "properties": {
+      "id": "file.save",
+      "description": "Save the file (atomic; keeps delimiter and header)",
+      "adapter": "file.save",
+      "tags": [
+        "editing"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "app.close",
+    "properties": {
+      "id": "app.close",
+      "description": "Quit (asks again when edits are unsaved)",
+      "adapter": "app.close",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "input.insert",
+    "properties": {
+      "id": "input.insert",
+      "description": "Type into the filter",
+      "adapter": "input.insert",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "input.backspace",
+    "properties": {
+      "id": "input.backspace",
+      "description": "Delete the character before the cursor",
+      "adapter": "input.backspace",
+      "tags": [
+        "input",
+        "readline"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "input.accept",
+    "properties": {
+      "id": "input.accept",
+      "description": "Keep the filter and return to the grid",
+      "adapter": "input.accept",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "input.cancel",
+    "properties": {
+      "id": "input.cancel",
+      "description": "Clear the filter and return to the grid",
+      "adapter": "input.cancel",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "palette.insert",
+    "properties": {
+      "id": "palette.insert",
+      "description": "Type into the palette query",
+      "adapter": "palette.insert",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "palette.backspace",
+    "properties": {
+      "id": "palette.backspace",
+      "description": "Delete the last query character",
+      "adapter": "palette.backspace",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "palette.close",
+    "properties": {
+      "id": "palette.close",
+      "description": "Close the palette",
+      "adapter": "palette.close",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "picker.confirm",
+    "properties": {
+      "id": "picker.confirm",
+      "description": "Run the highlighted command",
+      "adapter": "picker.confirm",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "picker.mode.cycle",
+    "properties": {
+      "id": "picker.mode.cycle",
+      "description": "Cycle the match mode",
+      "adapter": "picker.mode.cycle",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "files.insert",
+    "properties": {
+      "id": "files.insert",
+      "description": "Type into the file filter",
+      "adapter": "files.insert",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "files.backspace",
+    "properties": {
+      "id": "files.backspace",
+      "description": "Delete a filter character, or go to the parent directory",
+      "adapter": "files.backspace",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "files.close",
+    "properties": {
+      "id": "files.close",
+      "description": "Close the file picker",
+      "adapter": "files.close",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "pathpicker.open",
+    "properties": {
+      "id": "pathpicker.open",
+      "description": "Open the highlighted directory or file",
+      "adapter": "pathpicker.open",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "pathpicker.parent",
+    "properties": {
+      "id": "pathpicker.parent",
+      "description": "Go to the parent directory",
+      "adapter": "pathpicker.parent",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "pathpicker.hidden.toggle",
+    "properties": {
+      "id": "pathpicker.hidden.toggle",
+      "description": "Show or hide dotfiles",
+      "adapter": "pathpicker.hidden.toggle",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "pathpicker.preview.toggle",
+    "properties": {
+      "id": "pathpicker.preview.toggle",
+      "description": "Show or hide the preview",
+      "adapter": "pathpicker.preview.toggle",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "pathpicker.mode.cycle",
+    "properties": {
+      "id": "pathpicker.mode.cycle",
+      "description": "Cycle the match mode",
+      "adapter": "pathpicker.mode.cycle",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "help.close",
+    "properties": {
+      "id": "help.close",
+      "description": "Close help",
+      "adapter": "help.close",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "form.insert",
+    "properties": {
+      "id": "form.insert",
+      "description": "Type into the field",
+      "adapter": "form.insert",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "form.backspace",
+    "properties": {
+      "id": "form.backspace",
+      "description": "Delete the last character",
+      "adapter": "form.backspace",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "form.clear",
+    "properties": {
+      "id": "form.clear",
+      "description": "Clear the field",
+      "adapter": "form.clear",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "form.submit",
+    "properties": {
+      "id": "form.submit",
+      "description": "Apply the row",
+      "adapter": "form.submit",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "form.cancel",
+    "properties": {
+      "id": "form.cancel",
+      "description": "Discard the form",
+      "adapter": "form.cancel",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "clipboard.done",
+    "properties": {
+      "id": "clipboard.done",
+      "description": "Clipboard copy finished",
+      "adapter": "clipboard.done",
+      "tags": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "input.line.start",
+    "properties": {
+      "id": "input.line.start",
+      "description": "Move cursor to the start of the line",
+      "adapter": "input.line.start",
+      "tags": [
+        "input",
+        "readline"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "input.line.end",
+    "properties": {
+      "id": "input.line.end",
+      "description": "Move cursor to the end of the line",
+      "adapter": "input.line.end",
+      "tags": [
+        "input",
+        "readline"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "input.char.left",
+    "properties": {
+      "id": "input.char.left",
+      "description": "Move cursor back one character",
+      "adapter": "input.char.left",
+      "tags": [
+        "input",
+        "readline"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "input.char.right",
+    "properties": {
+      "id": "input.char.right",
+      "description": "Move cursor forward one character",
+      "adapter": "input.char.right",
+      "tags": [
+        "input",
+        "readline"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "input.word.left",
+    "properties": {
+      "id": "input.word.left",
+      "description": "Move cursor back one word",
+      "adapter": "input.word.left",
+      "tags": [
+        "input",
+        "readline"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "input.word.right",
+    "properties": {
+      "id": "input.word.right",
+      "description": "Move cursor forward one word",
+      "adapter": "input.word.right",
+      "tags": [
+        "input",
+        "readline"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "input.delete.char",
+    "properties": {
+      "id": "input.delete.char",
+      "description": "Delete the character under the cursor",
+      "adapter": "input.delete.char",
+      "tags": [
+        "input",
+        "readline"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "input.kill.word.back",
+    "properties": {
+      "id": "input.kill.word.back",
+      "description": "Delete the word before the cursor into the kill ring",
+      "adapter": "input.kill.word.back",
+      "tags": [
+        "input",
+        "readline"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "input.kill.word.forward",
+    "properties": {
+      "id": "input.kill.word.forward",
+      "description": "Delete the word after the cursor into the kill ring",
+      "adapter": "input.kill.word.forward",
+      "tags": [
+        "input",
+        "readline"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "input.kill.line.back",
+    "properties": {
+      "id": "input.kill.line.back",
+      "description": "Delete from the cursor to the start of the line",
+      "adapter": "input.kill.line.back",
+      "tags": [
+        "input",
+        "readline"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "input.kill.line.forward",
+    "properties": {
+      "id": "input.kill.line.forward",
+      "description": "Delete from the cursor to the end of the line",
+      "adapter": "input.kill.line.forward",
+      "tags": [
+        "input",
+        "readline"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "input.transpose",
+    "properties": {
+      "id": "input.transpose",
+      "description": "Transpose the two characters before the cursor",
+      "adapter": "input.transpose",
+      "tags": [
+        "input",
+        "readline"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "input.yank.kill",
+    "properties": {
+      "id": "input.yank.kill",
+      "description": "Insert the last killed text at the cursor",
+      "adapter": "input.yank.kill",
+      "tags": [
+        "input",
+        "readline"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.left",
+    "properties": {
+      "id": "motion.left",
+      "description": "Move left",
+      "adapter": "motion.left",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "h"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.down",
+    "properties": {
+      "id": "motion.down",
+      "description": "Move down",
+      "adapter": "motion.down",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "j"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.up",
+    "properties": {
+      "id": "motion.up",
+      "description": "Move up",
+      "adapter": "motion.up",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "k"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.right",
+    "properties": {
+      "id": "motion.right",
+      "description": "Move right",
+      "adapter": "motion.right",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "l"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.word.next",
+    "properties": {
+      "id": "motion.word.next",
+      "description": "Next word",
+      "adapter": "motion.word.next",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "w"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.word.prev",
+    "properties": {
+      "id": "motion.word.prev",
+      "description": "Previous word",
+      "adapter": "motion.word.prev",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "b"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.word.end",
+    "properties": {
+      "id": "motion.word.end",
+      "description": "End of word",
+      "adapter": "motion.word.end",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "e"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.block.next",
+    "properties": {
+      "id": "motion.block.next",
+      "description": "Next block",
+      "adapter": "motion.block.next",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "}"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.block.prev",
+    "properties": {
+      "id": "motion.block.prev",
+      "description": "Previous block",
+      "adapter": "motion.block.prev",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "{"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.group.next",
+    "properties": {
+      "id": "motion.group.next",
+      "description": "Next group",
+      "adapter": "motion.group.next",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": ")"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.group.prev",
+    "properties": {
+      "id": "motion.group.prev",
+      "description": "Previous group",
+      "adapter": "motion.group.prev",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "("
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.top",
+    "properties": {
+      "id": "motion.top",
+      "description": "Go to top",
+      "adapter": "motion.top",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "g g"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.bottom",
+    "properties": {
+      "id": "motion.bottom",
+      "description": "Go to bottom",
+      "adapter": "motion.bottom",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "G"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.start",
+    "properties": {
+      "id": "motion.start",
+      "description": "Go to start",
+      "adapter": "motion.start",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "0"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.end",
+    "properties": {
+      "id": "motion.end",
+      "description": "Go to end",
+      "adapter": "motion.end",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "$"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.page.down",
+    "properties": {
+      "id": "motion.page.down",
+      "description": "Page down",
+      "adapter": "motion.page.down",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "ctrl+f"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.page.up",
+    "properties": {
+      "id": "motion.page.up",
+      "description": "Page up",
+      "adapter": "motion.page.up",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "ctrl+b"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.half.down",
+    "properties": {
+      "id": "motion.half.down",
+      "description": "Half page down",
+      "adapter": "motion.half.down",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "ctrl+d"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.half.up",
+    "properties": {
+      "id": "motion.half.up",
+      "description": "Half page up",
+      "adapter": "motion.half.up",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "ctrl+u"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.scroll.down",
+    "properties": {
+      "id": "motion.scroll.down",
+      "description": "Scroll viewport down",
+      "adapter": "motion.scroll.down",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "ctrl+e"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "motion.scroll.up",
+    "properties": {
+      "id": "motion.scroll.up",
+      "description": "Scroll viewport up",
+      "adapter": "motion.scroll.up",
+      "tags": [
+        "motion",
+        "repeatable"
+      ],
+      "meta": {
+        "keys": "ctrl+y"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "page.prev",
+    "properties": {
+      "id": "page.prev",
+      "description": "Previous page",
+      "adapter": "page.prev"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "page.next",
+    "properties": {
+      "id": "page.next",
+      "description": "Next page",
+      "adapter": "page.next"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "count.push",
+    "properties": {
+      "id": "count.push",
+      "description": "Accumulate motion count",
+      "adapter": "count.push"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "selection.follow",
+    "properties": {
+      "id": "selection.follow",
+      "description": "Synchronize the selected location from native navigation",
+      "adapter": "selection.follow"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "host.start",
+    "properties": {
+      "id": "host.start",
+      "description": "Start the application with process streams",
+      "adapter": "host.start"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "host.run",
+    "properties": {
+      "id": "host.run",
+      "description": "Run the application with supplied streams",
+      "adapter": "host.run"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "codec.delimited",
+    "properties": {
+      "id": "codec.delimited",
+      "description": "Decode and encode delimited data",
+      "adapter": "codec.delimited"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "codec.json",
+    "properties": {
+      "id": "codec.json",
+      "description": "Encode JSON records",
+      "adapter": "codec.json"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "codec.markdown",
+    "properties": {
+      "id": "codec.markdown",
+      "description": "Encode a Markdown table",
+      "adapter": "codec.markdown"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "codec.table",
+    "properties": {
+      "id": "codec.table",
+      "description": "Encode a plain table",
+      "adapter": "codec.table"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "matcher.substring",
+    "properties": {
+      "id": "matcher.substring",
+      "description": "Case-insensitive substring matching",
+      "adapter": "matcher.substring"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "matcher.fuzzy",
+    "properties": {
+      "id": "matcher.fuzzy",
+      "description": "Fuzzy text matching",
+      "adapter": "matcher.fuzzy"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "verb",
+    "id": "matcher.regex",
+    "properties": {
+      "id": "matcher.regex",
+      "description": "Regular expression matching",
+      "adapter": "matcher.regex"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  }
+]

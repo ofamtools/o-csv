@@ -24,8 +24,23 @@ func (p DataPage) TotalItems() int             { return p.total }
 func (p DataPage) HasNext() bool {
 	return p.pagination != nil && p.pagination.Offset()+p.ItemCount() < p.matched
 }
-func (p DataPage) HasPrev() bool                                { return p.pagination != nil && p.pagination.Offset() > 0 }
-func (p DataPage) Cell(row RowID, column ColumnID) (Cell, bool) { return p.source.Cell(row, column) }
-func (p DataPage) Columns() Columns                             { return p.source.Columns() }
-func (p DataPage) Revision() Revision                           { return p.source.Revision() }
-func (p DataPage) Row(id RowID) RowSource                       { return singleRow(p, id) }
+func (p DataPage) HasPrev() bool { return p.pagination != nil && p.pagination.Offset() > 0 }
+func (p DataPage) Cell(row RowID, column ColumnID) (Cell, bool) {
+	if p.source == nil {
+		return Cell{}, false
+	}
+	return p.source.Cell(row, column)
+}
+func (p DataPage) Columns() Columns {
+	if p.source == nil {
+		return Columns{}
+	}
+	return p.source.Columns()
+}
+func (p DataPage) Revision() Revision {
+	if p.source == nil {
+		return Revision{}
+	}
+	return p.source.Revision()
+}
+func (p DataPage) Row(id RowID) RowSource { return singleRow(p, id) }

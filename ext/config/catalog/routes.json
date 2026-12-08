@@ -1,0 +1,135 @@
+[
+  {
+    "kind": "route",
+    "id": "show",
+    "properties": {
+      "name": "show",
+      "summary": "filter, sort, and print rows from a CSV/TSV/PSV file",
+      "usage": "FILE [--where COL~TEXT]... [--search TEXT] [--sort COL] [--desc] [--limit N] [--format json|table|markdown] [--delim D] [--no-header]",
+      "adapter": "show"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "route",
+    "id": "columns",
+    "properties": {
+      "name": "columns",
+      "summary": "list columns and inferred types of a CSV/TSV/PSV file",
+      "usage": "FILE [--format json|table|markdown] [--delim D] [--no-header]",
+      "adapter": "columns"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "route",
+    "id": "stats",
+    "properties": {
+      "name": "stats",
+      "summary": "summarize row count, types, empty/distinct counts, and min/max per column",
+      "usage": "FILE [--format json|table|markdown] [--delim D] [--no-header]",
+      "adapter": "stats"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "route",
+    "id": "smoke",
+    "properties": {
+      "name": "smoke",
+      "summary": "run a headless 120x32 smoke render check",
+      "usage": "[FILE] [--delim D] [--no-header]",
+      "adapter": "smoke",
+      "aliases": [
+        "--smoke"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "route",
+    "id": "tutorial.build",
+    "properties": {
+      "name": "tutorial.build",
+      "summary": "build deterministic illustrated tutorials",
+      "usage": "[--spec PATH] [--out DIR] [--vhs]",
+      "adapter": "tutorial.build"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  }
+]

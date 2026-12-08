@@ -1,0 +1,6041 @@
+[
+  {
+    "kind": "binding",
+    "id": "csv.normal.0",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "/"
+      ],
+      "command": "filter.all",
+      "hint": "filter all columns"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.1",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "f"
+      ],
+      "command": "filter.column",
+      "hint": "filter active column"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.2",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "ctrl+m"
+      ],
+      "command": "filter.mode.cycle",
+      "hint": "match mode"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.3",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "alt+m"
+      ],
+      "command": "filter.mode.cycle",
+      "hint": "match mode"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.4",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "esc"
+      ],
+      "command": "filter.clear",
+      "hint": "clear filter"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.5",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "s"
+      ],
+      "command": "sort.cycle",
+      "hint": "sort column"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.6",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "g",
+        "b"
+      ],
+      "command": "group.toggle",
+      "hint": "group by column"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.7",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "z",
+        "a"
+      ],
+      "command": "group.collapse",
+      "hint": "fold group"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.8",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "-"
+      ],
+      "command": "column.hide",
+      "hint": "hide column"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.9",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "g",
+        "="
+      ],
+      "command": "column.show.all",
+      "hint": "show all columns"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.10",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "enter"
+      ],
+      "command": "detail.toggle",
+      "hint": "row detail"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.11",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "ctrl+w",
+        ">"
+      ],
+      "command": "split.grow",
+      "hint": "wider grid"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.12",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "ctrl+w",
+        "<"
+      ],
+      "command": "split.shrink",
+      "hint": "narrower grid"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.13",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "ctrl+w",
+        "="
+      ],
+      "command": "split.reset",
+      "hint": "reset split"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.14",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "ctrl+w",
+        "j"
+      ],
+      "command": "detail.scroll.down",
+      "hint": "scroll detail down"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.15",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "ctrl+w",
+        "k"
+      ],
+      "command": "detail.scroll.up",
+      "hint": "scroll detail up"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.16",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "y"
+      ],
+      "command": "yank.cell",
+      "hint": "copy cell"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.17",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "Y"
+      ],
+      "command": "yank.row",
+      "hint": "copy row"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.18",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "ctrl+o"
+      ],
+      "command": "file.open",
+      "hint": "open file"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.19",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        ":"
+      ],
+      "command": "palette.open",
+      "hint": "commands"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.20",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "?"
+      ],
+      "command": "help.open",
+      "hint": "help"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.21",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "ctrl+e"
+      ],
+      "command": "edit.toggle",
+      "hint": "edit mode"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.22",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "i"
+      ],
+      "command": "edit.row",
+      "hint": "edit row"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.23",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "e"
+      ],
+      "command": "edit.row",
+      "hint": "edit row"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.24",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "o"
+      ],
+      "command": "edit.insert",
+      "hint": "new row below"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.25",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "d",
+        "d"
+      ],
+      "command": "edit.delete",
+      "hint": "delete row"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.26",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "t",
+        "u"
+      ],
+      "command": "edit.upper",
+      "hint": "UPPER cell"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.27",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "t",
+        "l"
+      ],
+      "command": "edit.lower",
+      "hint": "lower cell"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.28",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "t",
+        "t"
+      ],
+      "command": "edit.title",
+      "hint": "Title cell"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.29",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "u"
+      ],
+      "command": "history.undo",
+      "hint": "undo"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.30",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "ctrl+r"
+      ],
+      "command": "history.redo",
+      "hint": "redo"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.31",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "ctrl+s"
+      ],
+      "command": "file.save",
+      "hint": "save"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.32",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "q"
+      ],
+      "command": "app.close",
+      "hint": "quit"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.33",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "ctrl+c"
+      ],
+      "command": "app.close",
+      "hint": "quit"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.34",
+    "properties": {
+      "mode": "input",
+      "class": "printable",
+      "command": "input.insert",
+      "args": {
+        "text": "$text"
+      },
+      "hint": "type"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.35",
+    "properties": {
+      "mode": "input",
+      "class": "paste",
+      "command": "input.insert",
+      "args": {
+        "text": "$text"
+      },
+      "hint": "paste"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.36",
+    "properties": {
+      "mode": "input",
+      "keys": [
+        "backspace"
+      ],
+      "command": "input.backspace",
+      "hint": "delete"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.37",
+    "properties": {
+      "mode": "input",
+      "keys": [
+        "enter"
+      ],
+      "command": "input.accept",
+      "hint": "keep filter"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.38",
+    "properties": {
+      "mode": "input",
+      "keys": [
+        "esc"
+      ],
+      "command": "input.cancel",
+      "hint": "clear filter"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.39",
+    "properties": {
+      "mode": "input",
+      "keys": [
+        "ctrl+c"
+      ],
+      "command": "input.cancel",
+      "hint": "clear filter"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.40",
+    "properties": {
+      "mode": "input",
+      "keys": [
+        "ctrl+m"
+      ],
+      "command": "filter.mode.cycle",
+      "hint": "match mode"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.41",
+    "properties": {
+      "mode": "input",
+      "keys": [
+        "alt+m"
+      ],
+      "command": "filter.mode.cycle",
+      "hint": "match mode"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.42",
+    "properties": {
+      "mode": "input",
+      "keys": [
+        "tab"
+      ],
+      "command": "filter.mode.cycle",
+      "hint": "match mode"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.43",
+    "properties": {
+      "mode": "input",
+      "keys": [
+        "down"
+      ],
+      "command": "motion.down",
+      "hint": "next row"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.44",
+    "properties": {
+      "mode": "input",
+      "keys": [
+        "ctrl+n"
+      ],
+      "command": "motion.down",
+      "hint": "next row"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.45",
+    "properties": {
+      "mode": "input",
+      "keys": [
+        "up"
+      ],
+      "command": "motion.up",
+      "hint": "previous row"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.46",
+    "properties": {
+      "mode": "input",
+      "keys": [
+        "ctrl+p"
+      ],
+      "command": "motion.up",
+      "hint": "previous row"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.47",
+    "properties": {
+      "mode": "input",
+      "keys": [
+        "pgdown"
+      ],
+      "command": "motion.page.down",
+      "hint": "page down"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.48",
+    "properties": {
+      "mode": "input",
+      "keys": [
+        "pgup"
+      ],
+      "command": "motion.page.up",
+      "hint": "page up"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.49",
+    "properties": {
+      "mode": "palette",
+      "class": "printable",
+      "command": "palette.insert",
+      "args": {
+        "text": "$text"
+      },
+      "hint": "type"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.50",
+    "properties": {
+      "mode": "palette",
+      "class": "paste",
+      "command": "palette.insert",
+      "args": {
+        "text": "$text"
+      },
+      "hint": "paste"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.51",
+    "properties": {
+      "mode": "palette",
+      "keys": [
+        "backspace"
+      ],
+      "command": "palette.backspace",
+      "hint": "delete"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.52",
+    "properties": {
+      "mode": "palette",
+      "keys": [
+        "enter"
+      ],
+      "command": "picker.confirm",
+      "hint": "run"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.53",
+    "properties": {
+      "mode": "palette",
+      "keys": [
+        "esc"
+      ],
+      "command": "palette.close",
+      "hint": "close"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.54",
+    "properties": {
+      "mode": "palette",
+      "keys": [
+        "ctrl+c"
+      ],
+      "command": "palette.close",
+      "hint": "close"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.55",
+    "properties": {
+      "mode": "palette",
+      "keys": [
+        "ctrl+m"
+      ],
+      "command": "picker.mode.cycle",
+      "hint": "match mode"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.56",
+    "properties": {
+      "mode": "palette",
+      "keys": [
+        "alt+m"
+      ],
+      "command": "picker.mode.cycle",
+      "hint": "match mode"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.57",
+    "properties": {
+      "mode": "palette",
+      "keys": [
+        "tab"
+      ],
+      "command": "picker.mode.cycle",
+      "hint": "match mode"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.58",
+    "properties": {
+      "mode": "palette",
+      "keys": [
+        "down"
+      ],
+      "command": "motion.down",
+      "hint": "next"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.59",
+    "properties": {
+      "mode": "palette",
+      "keys": [
+        "ctrl+n"
+      ],
+      "command": "motion.down",
+      "hint": "next"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.60",
+    "properties": {
+      "mode": "palette",
+      "keys": [
+        "up"
+      ],
+      "command": "motion.up",
+      "hint": "previous"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.61",
+    "properties": {
+      "mode": "palette",
+      "keys": [
+        "ctrl+p"
+      ],
+      "command": "motion.up",
+      "hint": "previous"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.62",
+    "properties": {
+      "mode": "palette",
+      "keys": [
+        "pgdown"
+      ],
+      "command": "motion.page.down",
+      "hint": "page down"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.63",
+    "properties": {
+      "mode": "palette",
+      "keys": [
+        "pgup"
+      ],
+      "command": "motion.page.up",
+      "hint": "page up"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.64",
+    "properties": {
+      "mode": "files",
+      "class": "printable",
+      "command": "files.insert",
+      "args": {
+        "text": "$text"
+      },
+      "hint": "filter"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.65",
+    "properties": {
+      "mode": "files",
+      "class": "paste",
+      "command": "files.insert",
+      "args": {
+        "text": "$text"
+      },
+      "hint": "paste"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.66",
+    "properties": {
+      "mode": "files",
+      "keys": [
+        "backspace"
+      ],
+      "command": "files.backspace",
+      "hint": "delete / parent dir"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.67",
+    "properties": {
+      "mode": "files",
+      "keys": [
+        "enter"
+      ],
+      "command": "pathpicker.open",
+      "hint": "open"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.68",
+    "properties": {
+      "mode": "files",
+      "keys": [
+        "right"
+      ],
+      "command": "pathpicker.open",
+      "hint": "open"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.69",
+    "properties": {
+      "mode": "files",
+      "keys": [
+        "left"
+      ],
+      "command": "pathpicker.parent",
+      "hint": "parent dir"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.70",
+    "properties": {
+      "mode": "files",
+      "keys": [
+        "esc"
+      ],
+      "command": "files.close",
+      "hint": "close"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.71",
+    "properties": {
+      "mode": "files",
+      "keys": [
+        "ctrl+c"
+      ],
+      "command": "files.close",
+      "hint": "close"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.72",
+    "properties": {
+      "mode": "files",
+      "keys": [
+        "tab"
+      ],
+      "command": "pathpicker.preview.toggle",
+      "hint": "preview"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.73",
+    "properties": {
+      "mode": "files",
+      "keys": [
+        "ctrl+t"
+      ],
+      "command": "pathpicker.hidden.toggle",
+      "hint": "dotfiles"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.74",
+    "properties": {
+      "mode": "files",
+      "keys": [
+        "ctrl+m"
+      ],
+      "command": "pathpicker.mode.cycle",
+      "hint": "match mode"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.75",
+    "properties": {
+      "mode": "files",
+      "keys": [
+        "alt+m"
+      ],
+      "command": "pathpicker.mode.cycle",
+      "hint": "match mode"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.76",
+    "properties": {
+      "mode": "files",
+      "keys": [
+        "down"
+      ],
+      "command": "motion.down",
+      "hint": "next"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.77",
+    "properties": {
+      "mode": "files",
+      "keys": [
+        "ctrl+n"
+      ],
+      "command": "motion.down",
+      "hint": "next"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.78",
+    "properties": {
+      "mode": "files",
+      "keys": [
+        "up"
+      ],
+      "command": "motion.up",
+      "hint": "previous"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.79",
+    "properties": {
+      "mode": "files",
+      "keys": [
+        "ctrl+p"
+      ],
+      "command": "motion.up",
+      "hint": "previous"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.80",
+    "properties": {
+      "mode": "files",
+      "keys": [
+        "pgdown"
+      ],
+      "command": "motion.page.down",
+      "hint": "page down"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.81",
+    "properties": {
+      "mode": "files",
+      "keys": [
+        "pgup"
+      ],
+      "command": "motion.page.up",
+      "hint": "page up"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.82",
+    "properties": {
+      "mode": "form",
+      "class": "printable",
+      "command": "form.insert",
+      "args": {
+        "text": "$text"
+      },
+      "hint": "type"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.83",
+    "properties": {
+      "mode": "form",
+      "class": "paste",
+      "command": "form.insert",
+      "args": {
+        "text": "$text"
+      },
+      "hint": "paste"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.84",
+    "properties": {
+      "mode": "form",
+      "keys": [
+        "backspace"
+      ],
+      "command": "form.backspace",
+      "hint": "delete"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.85",
+    "properties": {
+      "mode": "form",
+      "keys": [
+        "ctrl+u"
+      ],
+      "command": "form.clear",
+      "hint": "clear field"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.86",
+    "properties": {
+      "mode": "form",
+      "keys": [
+        "tab"
+      ],
+      "command": "motion.down",
+      "hint": "next field"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.87",
+    "properties": {
+      "mode": "form",
+      "keys": [
+        "down"
+      ],
+      "command": "motion.down",
+      "hint": "next field"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.88",
+    "properties": {
+      "mode": "form",
+      "keys": [
+        "shift+tab"
+      ],
+      "command": "motion.up",
+      "hint": "previous field"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.89",
+    "properties": {
+      "mode": "form",
+      "keys": [
+        "up"
+      ],
+      "command": "motion.up",
+      "hint": "previous field"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.90",
+    "properties": {
+      "mode": "form",
+      "keys": [
+        "enter"
+      ],
+      "command": "form.submit",
+      "hint": "apply"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.91",
+    "properties": {
+      "mode": "form",
+      "keys": [
+        "esc"
+      ],
+      "command": "form.cancel",
+      "hint": "cancel"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.92",
+    "properties": {
+      "mode": "form",
+      "keys": [
+        "ctrl+c"
+      ],
+      "command": "form.cancel",
+      "hint": "cancel"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.93",
+    "properties": {
+      "mode": "help",
+      "keys": [
+        "esc"
+      ],
+      "command": "help.close",
+      "hint": "close"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.94",
+    "properties": {
+      "mode": "help",
+      "keys": [
+        "q"
+      ],
+      "command": "help.close",
+      "hint": "close"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.95",
+    "properties": {
+      "mode": "help",
+      "keys": [
+        "?"
+      ],
+      "command": "help.close",
+      "hint": "close"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.96",
+    "properties": {
+      "mode": "help",
+      "keys": [
+        "ctrl+c"
+      ],
+      "command": "help.close",
+      "hint": "close"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.97",
+    "properties": {
+      "mode": "normal",
+      "command": "motion.left",
+      "hint": "Move left",
+      "keys": [
+        "h"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.98",
+    "properties": {
+      "mode": "normal",
+      "command": "motion.down",
+      "hint": "Move down",
+      "keys": [
+        "j"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.99",
+    "properties": {
+      "mode": "normal",
+      "command": "motion.up",
+      "hint": "Move up",
+      "keys": [
+        "k"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.100",
+    "properties": {
+      "mode": "normal",
+      "command": "motion.right",
+      "hint": "Move right",
+      "keys": [
+        "l"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.101",
+    "properties": {
+      "mode": "normal",
+      "command": "motion.block.next",
+      "hint": "Next block",
+      "keys": [
+        "}"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.102",
+    "properties": {
+      "mode": "normal",
+      "command": "motion.block.prev",
+      "hint": "Previous block",
+      "keys": [
+        "{"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.103",
+    "properties": {
+      "mode": "normal",
+      "command": "motion.top",
+      "hint": "Go to top",
+      "keys": [
+        "g",
+        "g"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.104",
+    "properties": {
+      "mode": "normal",
+      "command": "motion.bottom",
+      "hint": "Go to bottom",
+      "keys": [
+        "G"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.105",
+    "properties": {
+      "mode": "normal",
+      "command": "motion.start",
+      "hint": "Go to start",
+      "class": "digit-0",
+      "when": "count == null"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.106",
+    "properties": {
+      "mode": "normal",
+      "command": "motion.end",
+      "hint": "Go to end",
+      "keys": [
+        "$"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.107",
+    "properties": {
+      "mode": "normal",
+      "command": "motion.page.down",
+      "hint": "Page down",
+      "keys": [
+        "ctrl+f"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.108",
+    "properties": {
+      "mode": "normal",
+      "command": "motion.page.up",
+      "hint": "Page up",
+      "keys": [
+        "ctrl+b"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.109",
+    "properties": {
+      "mode": "normal",
+      "command": "motion.half.down",
+      "hint": "Half page down",
+      "keys": [
+        "ctrl+d"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.110",
+    "properties": {
+      "mode": "normal",
+      "command": "motion.half.up",
+      "hint": "Half page up",
+      "keys": [
+        "ctrl+u"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.111",
+    "properties": {
+      "mode": "normal",
+      "class": "digit",
+      "command": "count.push",
+      "args": {
+        "digit": "$key"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.112",
+    "properties": {
+      "mode": "help",
+      "command": "motion.left",
+      "hint": "Move left",
+      "keys": [
+        "h"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.113",
+    "properties": {
+      "mode": "help",
+      "command": "motion.down",
+      "hint": "Move down",
+      "keys": [
+        "j"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.114",
+    "properties": {
+      "mode": "help",
+      "command": "motion.up",
+      "hint": "Move up",
+      "keys": [
+        "k"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.115",
+    "properties": {
+      "mode": "help",
+      "command": "motion.right",
+      "hint": "Move right",
+      "keys": [
+        "l"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.116",
+    "properties": {
+      "mode": "help",
+      "command": "motion.block.next",
+      "hint": "Next block",
+      "keys": [
+        "}"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.117",
+    "properties": {
+      "mode": "help",
+      "command": "motion.block.prev",
+      "hint": "Previous block",
+      "keys": [
+        "{"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.118",
+    "properties": {
+      "mode": "help",
+      "command": "motion.top",
+      "hint": "Go to top",
+      "keys": [
+        "g",
+        "g"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.119",
+    "properties": {
+      "mode": "help",
+      "command": "motion.bottom",
+      "hint": "Go to bottom",
+      "keys": [
+        "G"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.120",
+    "properties": {
+      "mode": "help",
+      "command": "motion.start",
+      "hint": "Go to start",
+      "class": "digit-0",
+      "when": "count == null"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.121",
+    "properties": {
+      "mode": "help",
+      "command": "motion.end",
+      "hint": "Go to end",
+      "keys": [
+        "$"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.122",
+    "properties": {
+      "mode": "help",
+      "command": "motion.page.down",
+      "hint": "Page down",
+      "keys": [
+        "ctrl+f"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.123",
+    "properties": {
+      "mode": "help",
+      "command": "motion.page.up",
+      "hint": "Page up",
+      "keys": [
+        "ctrl+b"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.124",
+    "properties": {
+      "mode": "help",
+      "command": "motion.half.down",
+      "hint": "Half page down",
+      "keys": [
+        "ctrl+d"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.125",
+    "properties": {
+      "mode": "help",
+      "command": "motion.half.up",
+      "hint": "Half page up",
+      "keys": [
+        "ctrl+u"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.126",
+    "properties": {
+      "mode": "help",
+      "command": "motion.scroll.down",
+      "hint": "Scroll viewport down",
+      "keys": [
+        "ctrl+e"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.127",
+    "properties": {
+      "mode": "help",
+      "command": "motion.scroll.up",
+      "hint": "Scroll viewport up",
+      "keys": [
+        "ctrl+y"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.help.128",
+    "properties": {
+      "mode": "help",
+      "class": "digit",
+      "command": "count.push",
+      "args": {
+        "digit": "$key"
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.129",
+    "properties": {
+      "keys": [
+        "ctrl+a"
+      ],
+      "command": "input.line.start",
+      "hint": "line start",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.130",
+    "properties": {
+      "keys": [
+        "home"
+      ],
+      "command": "input.line.start",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.131",
+    "properties": {
+      "keys": [
+        "ctrl+e"
+      ],
+      "command": "input.line.end",
+      "hint": "line end",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.132",
+    "properties": {
+      "keys": [
+        "end"
+      ],
+      "command": "input.line.end",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.133",
+    "properties": {
+      "keys": [
+        "ctrl+b"
+      ],
+      "command": "input.char.left",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.134",
+    "properties": {
+      "keys": [
+        "left"
+      ],
+      "command": "input.char.left",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.135",
+    "properties": {
+      "keys": [
+        "ctrl+f"
+      ],
+      "command": "input.char.right",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.136",
+    "properties": {
+      "keys": [
+        "right"
+      ],
+      "command": "input.char.right",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.137",
+    "properties": {
+      "keys": [
+        "alt+b"
+      ],
+      "command": "input.word.left",
+      "hint": "word left",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.138",
+    "properties": {
+      "keys": [
+        "ctrl+left"
+      ],
+      "command": "input.word.left",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.139",
+    "properties": {
+      "keys": [
+        "alt+f"
+      ],
+      "command": "input.word.right",
+      "hint": "word right",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.140",
+    "properties": {
+      "keys": [
+        "ctrl+right"
+      ],
+      "command": "input.word.right",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.141",
+    "properties": {
+      "keys": [
+        "ctrl+h"
+      ],
+      "command": "input.backspace",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.142",
+    "properties": {
+      "keys": [
+        "ctrl+d"
+      ],
+      "command": "input.delete.char",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.143",
+    "properties": {
+      "keys": [
+        "delete"
+      ],
+      "command": "input.delete.char",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.144",
+    "properties": {
+      "keys": [
+        "ctrl+w"
+      ],
+      "command": "input.kill.word.back",
+      "hint": "delete word",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.145",
+    "properties": {
+      "keys": [
+        "alt+backspace"
+      ],
+      "command": "input.kill.word.back",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.146",
+    "properties": {
+      "keys": [
+        "alt+d"
+      ],
+      "command": "input.kill.word.forward",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.147",
+    "properties": {
+      "keys": [
+        "ctrl+u"
+      ],
+      "command": "input.kill.line.back",
+      "hint": "clear to start",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.148",
+    "properties": {
+      "keys": [
+        "ctrl+k"
+      ],
+      "command": "input.kill.line.forward",
+      "hint": "clear to end",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.149",
+    "properties": {
+      "keys": [
+        "ctrl+t"
+      ],
+      "command": "input.transpose",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.input.150",
+    "properties": {
+      "keys": [
+        "ctrl+y"
+      ],
+      "command": "input.yank.kill",
+      "mode": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.151",
+    "properties": {
+      "keys": [
+        "ctrl+a"
+      ],
+      "command": "input.line.start",
+      "hint": "line start",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.152",
+    "properties": {
+      "keys": [
+        "home"
+      ],
+      "command": "input.line.start",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.153",
+    "properties": {
+      "keys": [
+        "ctrl+e"
+      ],
+      "command": "input.line.end",
+      "hint": "line end",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.154",
+    "properties": {
+      "keys": [
+        "end"
+      ],
+      "command": "input.line.end",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.155",
+    "properties": {
+      "keys": [
+        "ctrl+b"
+      ],
+      "command": "input.char.left",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.156",
+    "properties": {
+      "keys": [
+        "left"
+      ],
+      "command": "input.char.left",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.157",
+    "properties": {
+      "keys": [
+        "ctrl+f"
+      ],
+      "command": "input.char.right",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.158",
+    "properties": {
+      "keys": [
+        "right"
+      ],
+      "command": "input.char.right",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.159",
+    "properties": {
+      "keys": [
+        "alt+b"
+      ],
+      "command": "input.word.left",
+      "hint": "word left",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.160",
+    "properties": {
+      "keys": [
+        "ctrl+left"
+      ],
+      "command": "input.word.left",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.161",
+    "properties": {
+      "keys": [
+        "alt+f"
+      ],
+      "command": "input.word.right",
+      "hint": "word right",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.162",
+    "properties": {
+      "keys": [
+        "ctrl+right"
+      ],
+      "command": "input.word.right",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.163",
+    "properties": {
+      "keys": [
+        "ctrl+h"
+      ],
+      "command": "input.backspace",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.164",
+    "properties": {
+      "keys": [
+        "ctrl+d"
+      ],
+      "command": "input.delete.char",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.165",
+    "properties": {
+      "keys": [
+        "delete"
+      ],
+      "command": "input.delete.char",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.166",
+    "properties": {
+      "keys": [
+        "ctrl+w"
+      ],
+      "command": "input.kill.word.back",
+      "hint": "delete word",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.167",
+    "properties": {
+      "keys": [
+        "alt+backspace"
+      ],
+      "command": "input.kill.word.back",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.168",
+    "properties": {
+      "keys": [
+        "alt+d"
+      ],
+      "command": "input.kill.word.forward",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.169",
+    "properties": {
+      "keys": [
+        "ctrl+u"
+      ],
+      "command": "input.kill.line.back",
+      "hint": "clear to start",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.170",
+    "properties": {
+      "keys": [
+        "ctrl+k"
+      ],
+      "command": "input.kill.line.forward",
+      "hint": "clear to end",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.171",
+    "properties": {
+      "keys": [
+        "ctrl+t"
+      ],
+      "command": "input.transpose",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.palette.172",
+    "properties": {
+      "keys": [
+        "ctrl+y"
+      ],
+      "command": "input.yank.kill",
+      "mode": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.173",
+    "properties": {
+      "keys": [
+        "ctrl+a"
+      ],
+      "command": "input.line.start",
+      "hint": "line start",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.174",
+    "properties": {
+      "keys": [
+        "home"
+      ],
+      "command": "input.line.start",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.175",
+    "properties": {
+      "keys": [
+        "ctrl+e"
+      ],
+      "command": "input.line.end",
+      "hint": "line end",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.176",
+    "properties": {
+      "keys": [
+        "end"
+      ],
+      "command": "input.line.end",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.177",
+    "properties": {
+      "keys": [
+        "ctrl+b"
+      ],
+      "command": "input.char.left",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.178",
+    "properties": {
+      "keys": [
+        "ctrl+f"
+      ],
+      "command": "input.char.right",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.179",
+    "properties": {
+      "keys": [
+        "alt+b"
+      ],
+      "command": "input.word.left",
+      "hint": "word left",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.180",
+    "properties": {
+      "keys": [
+        "ctrl+left"
+      ],
+      "command": "input.word.left",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.181",
+    "properties": {
+      "keys": [
+        "alt+f"
+      ],
+      "command": "input.word.right",
+      "hint": "word right",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.182",
+    "properties": {
+      "keys": [
+        "ctrl+right"
+      ],
+      "command": "input.word.right",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.183",
+    "properties": {
+      "keys": [
+        "ctrl+h"
+      ],
+      "command": "input.backspace",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.184",
+    "properties": {
+      "keys": [
+        "ctrl+d"
+      ],
+      "command": "input.delete.char",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.185",
+    "properties": {
+      "keys": [
+        "delete"
+      ],
+      "command": "input.delete.char",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.186",
+    "properties": {
+      "keys": [
+        "ctrl+w"
+      ],
+      "command": "input.kill.word.back",
+      "hint": "delete word",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.187",
+    "properties": {
+      "keys": [
+        "alt+backspace"
+      ],
+      "command": "input.kill.word.back",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.188",
+    "properties": {
+      "keys": [
+        "alt+d"
+      ],
+      "command": "input.kill.word.forward",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.189",
+    "properties": {
+      "keys": [
+        "ctrl+u"
+      ],
+      "command": "input.kill.line.back",
+      "hint": "clear to start",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.190",
+    "properties": {
+      "keys": [
+        "ctrl+k"
+      ],
+      "command": "input.kill.line.forward",
+      "hint": "clear to end",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.files.191",
+    "properties": {
+      "keys": [
+        "ctrl+y"
+      ],
+      "command": "input.yank.kill",
+      "mode": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.192",
+    "properties": {
+      "keys": [
+        "ctrl+a"
+      ],
+      "command": "input.line.start",
+      "hint": "line start",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.193",
+    "properties": {
+      "keys": [
+        "home"
+      ],
+      "command": "input.line.start",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.194",
+    "properties": {
+      "keys": [
+        "ctrl+e"
+      ],
+      "command": "input.line.end",
+      "hint": "line end",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.195",
+    "properties": {
+      "keys": [
+        "end"
+      ],
+      "command": "input.line.end",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.196",
+    "properties": {
+      "keys": [
+        "ctrl+b"
+      ],
+      "command": "input.char.left",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.197",
+    "properties": {
+      "keys": [
+        "left"
+      ],
+      "command": "input.char.left",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.198",
+    "properties": {
+      "keys": [
+        "ctrl+f"
+      ],
+      "command": "input.char.right",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.199",
+    "properties": {
+      "keys": [
+        "right"
+      ],
+      "command": "input.char.right",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.200",
+    "properties": {
+      "keys": [
+        "alt+b"
+      ],
+      "command": "input.word.left",
+      "hint": "word left",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.201",
+    "properties": {
+      "keys": [
+        "ctrl+left"
+      ],
+      "command": "input.word.left",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.202",
+    "properties": {
+      "keys": [
+        "alt+f"
+      ],
+      "command": "input.word.right",
+      "hint": "word right",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.203",
+    "properties": {
+      "keys": [
+        "ctrl+right"
+      ],
+      "command": "input.word.right",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.204",
+    "properties": {
+      "keys": [
+        "ctrl+h"
+      ],
+      "command": "input.backspace",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.205",
+    "properties": {
+      "keys": [
+        "ctrl+d"
+      ],
+      "command": "input.delete.char",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.206",
+    "properties": {
+      "keys": [
+        "delete"
+      ],
+      "command": "input.delete.char",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.207",
+    "properties": {
+      "keys": [
+        "ctrl+w"
+      ],
+      "command": "input.kill.word.back",
+      "hint": "delete word",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.208",
+    "properties": {
+      "keys": [
+        "alt+backspace"
+      ],
+      "command": "input.kill.word.back",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.209",
+    "properties": {
+      "keys": [
+        "alt+d"
+      ],
+      "command": "input.kill.word.forward",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.210",
+    "properties": {
+      "keys": [
+        "ctrl+k"
+      ],
+      "command": "input.kill.line.forward",
+      "hint": "clear to end",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.211",
+    "properties": {
+      "keys": [
+        "ctrl+t"
+      ],
+      "command": "input.transpose",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.form.212",
+    "properties": {
+      "keys": [
+        "ctrl+y"
+      ],
+      "command": "input.yank.kill",
+      "mode": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.213",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "["
+      ],
+      "command": "page.prev",
+      "hint": "previous page"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.214",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "]"
+      ],
+      "command": "page.next",
+      "hint": "next page"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.215",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "tab"
+      ],
+      "command": "focus.next",
+      "hint": "next pane"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "binding",
+    "id": "csv.normal.216",
+    "properties": {
+      "mode": "normal",
+      "keys": [
+        "shift+tab"
+      ],
+      "command": "focus.prev",
+      "hint": "previous pane"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  }
+]

@@ -1,0 +1,140 @@
+[
+  {
+    "kind": "mode",
+    "id": "normal",
+    "properties": {
+      "name": "normal"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "mode",
+    "id": "input",
+    "properties": {
+      "name": "input"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "mode",
+    "id": "palette",
+    "properties": {
+      "name": "palette"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "mode",
+    "id": "files",
+    "properties": {
+      "name": "files"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "mode",
+    "id": "help",
+    "properties": {
+      "name": "help"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "mode",
+    "id": "form",
+    "properties": {
+      "name": "form"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  }
+]

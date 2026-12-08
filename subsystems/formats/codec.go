@@ -11,12 +11,16 @@ type codec struct {
 	encode func(values.RowSource, values.Format) ([]byte, error)
 }
 
+func newCodec(decode func([]byte, values.Format) (values.Dataset, error), encode func(values.RowSource, values.Format) ([]byte, error), detect func([]byte) rune) codec {
+	return codec{decode: decode, encode: encode, detect: detect}
+}
+
 func NewCodec(decode func([]byte, values.Format) (values.Dataset, error), encode func(values.RowSource, values.Format) ([]byte, error), detectors ...func([]byte) rune) values.Codec {
 	var detect func([]byte) rune
 	if len(detectors) > 0 {
 		detect = detectors[0]
 	}
-	return codec{decode: decode, encode: encode, detect: detect}
+	return newCodec(decode, encode, detect)
 }
 func (c codec) Decode(data []byte, format values.Format) (values.Dataset, error) {
 	if c.decode == nil {

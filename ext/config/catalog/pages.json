@@ -1,0 +1,422 @@
+[
+  {
+    "kind": "page",
+    "id": "sheet",
+    "properties": {
+      "id": "sheet",
+      "focus": "grid",
+      "mode": "normal",
+      "nodes": [
+        {
+          "id": "sheet",
+          "kind": "vstack",
+          "children": [
+            {
+              "id": "status",
+              "kind": "text",
+              "props": {
+                "source": "status"
+              }
+            },
+            {
+              "id": "body",
+              "kind": "split",
+              "flex": 1,
+              "ratio": 0.6,
+              "props": {
+                "setting": "show.layout",
+                "trailSource": true
+              },
+              "children": [
+                {
+                  "id": "grid",
+                  "kind": "table",
+                  "scope": "grid",
+                  "title": "Rows",
+                  "border": true,
+                  "focusable": true,
+                  "traits": [
+                    "nav",
+                    "scroll",
+                    "filter",
+                    "select"
+                  ],
+                  "props": {
+                    "source": "rows"
+                  },
+                  "facts": {
+                    "axis": "row"
+                  }
+                },
+                {
+                  "id": "detail",
+                  "kind": "table",
+                  "scope": "detail",
+                  "title": "Row detail",
+                  "border": true,
+                  "focusable": true,
+                  "traits": [
+                    "nav",
+                    "scroll",
+                    "filter",
+                    "select"
+                  ],
+                  "props": {
+                    "source": "properties"
+                  },
+                  "facts": {
+                    "axis": "column"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "filter",
+              "kind": "input",
+              "scope": "filter",
+              "title": "Filter",
+              "focusable": true,
+              "props": {
+                "source": "filter"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "page",
+    "id": "grid",
+    "properties": {
+      "id": "grid",
+      "title": "Rows",
+      "mode": "normal",
+      "nodes": [
+        {
+          "id": "grid",
+          "kind": "table",
+          "scope": "grid",
+          "title": "Rows",
+          "focusable": true,
+          "traits": [
+            "nav",
+            "scroll",
+            "filter",
+            "select"
+          ],
+          "props": {
+            "source": "rows"
+          },
+          "facts": {
+            "axis": "row"
+          }
+        }
+      ],
+      "focus": "grid"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "page",
+    "id": "detail",
+    "properties": {
+      "id": "detail",
+      "title": "Row detail",
+      "mode": "normal",
+      "nodes": [
+        {
+          "id": "detail",
+          "kind": "table",
+          "scope": "detail",
+          "title": "Row detail",
+          "focusable": true,
+          "traits": [
+            "nav",
+            "scroll",
+            "filter",
+            "select"
+          ],
+          "props": {
+            "source": "properties"
+          },
+          "facts": {
+            "axis": "column"
+          }
+        }
+      ],
+      "focus": "detail"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "page",
+    "id": "filter",
+    "properties": {
+      "id": "filter",
+      "title": "Filter",
+      "mode": "normal",
+      "nodes": [
+        {
+          "id": "filter",
+          "kind": "input",
+          "scope": "filter",
+          "title": "Filter",
+          "focusable": true,
+          "props": {
+            "source": "filter"
+          }
+        }
+      ],
+      "focus": "filter"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "page",
+    "id": "palette",
+    "properties": {
+      "id": "palette",
+      "title": "Command palette",
+      "mode": "palette",
+      "nodes": [
+        {
+          "id": "palette",
+          "kind": "picker",
+          "scope": "palette",
+          "title": "Command palette",
+          "focusable": true,
+          "traits": [
+            "nav",
+            "scroll",
+            "filter",
+            "select"
+          ],
+          "props": {
+            "source": "palette"
+          }
+        }
+      ],
+      "focus": "palette",
+      "container": "overlay"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "page",
+    "id": "files",
+    "properties": {
+      "id": "files",
+      "title": "Open a file",
+      "mode": "files",
+      "nodes": [
+        {
+          "id": "files",
+          "kind": "picker",
+          "scope": "files",
+          "title": "Open a file",
+          "focusable": true,
+          "traits": [
+            "nav",
+            "scroll",
+            "filter",
+            "select"
+          ],
+          "props": {
+            "source": "files"
+          }
+        }
+      ],
+      "focus": "files",
+      "container": "overlay"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "page",
+    "id": "form",
+    "properties": {
+      "id": "form",
+      "title": "Edit row",
+      "mode": "form",
+      "nodes": [
+        {
+          "id": "form",
+          "kind": "form",
+          "scope": "form",
+          "title": "Edit row",
+          "focusable": true,
+          "traits": [
+            "nav",
+            "scroll"
+          ],
+          "props": {
+            "source": "form"
+          },
+          "facts": {
+            "axis": "column"
+          }
+        }
+      ],
+      "focus": "form",
+      "container": "overlay"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "page",
+    "id": "help",
+    "properties": {
+      "id": "help",
+      "title": "Help",
+      "mode": "help",
+      "nodes": [
+        {
+          "id": "help",
+          "kind": "scroll",
+          "scope": "help",
+          "title": "Help",
+          "flex": 1,
+          "focusable": true,
+          "traits": [
+            "nav",
+            "scroll"
+          ],
+          "children": [
+            {
+              "id": "help.text",
+              "kind": "text",
+              "props": {
+                "source": "help"
+              }
+            }
+          ]
+        }
+      ],
+      "focus": "help",
+      "container": "overlay"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  }
+]

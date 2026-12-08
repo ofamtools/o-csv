@@ -1,0 +1,39 @@
+[
+  {
+    "kind": "tutorial",
+    "id": "default",
+    "properties": {
+      "id": "default",
+      "specPath": "docs/tutorials/o-csv.json",
+      "outDir": "docs/tutorials/out",
+      "tape": {
+        "outputMP4": "o-csv.mp4",
+        "fontSize": 15,
+        "widthPx": 1280,
+        "heightPx": 760,
+        "padding": 16,
+        "typingSpeed": "55ms",
+        "launchMs": 1500
+      },
+      "html": {
+        "includeTOC": true
+      }
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  }
+]

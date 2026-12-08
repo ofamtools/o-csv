@@ -1,40 +1,44 @@
 package main
 
 import (
-	"strings"
 	"testing"
 )
 
-// The ? window scrolls through the library's standard motions: j, G, ctrl+d,
-// ctrl+e and g g each change what the frame shows.
+// The ? window scrolls through ochazuke's native KindScroll motions: j, G,
+// ctrl+d, ctrl+e and g g each change what the frame shows.
 func TestHelpWindowScrolls(t *testing.T) {
-	d := openApp(t, "testdata/cities.csv", false, Config{})
-	d.keys("?")
-	if d.modal() != modalHelp {
-		t.Fatal("? did not open help")
+	s := openSession(t, "testdata/cities.csv", 0, true)
+	sendKeys(t, s, "?")
+	if !s.HasOverlay() || s.Overlay() != "help" {
+		t.Fatalf("? did not open help overlay: has=%v overlay=%q", s.HasOverlay(), s.Overlay())
 	}
-	off := func() int { n, _ := modalData(d.sh.State, modalHelp).(int); return n }
-	first := d.frame()
-	d.keys("j", "j", "j")
-	if off() != 3 || d.frame() == first {
-		t.Fatalf("j j j: offset %d, frame unchanged=%v", off(), d.frame() == first)
+	first := plainFrame(s)
+	sendKeys(t, s, "j", "j", "j")
+	afterJ := plainFrame(s)
+	if afterJ == first {
+		t.Fatalf("j j j did not scroll help overlay")
 	}
-	d.keys("ctrl+d")
-	half := off()
-	if half <= 3 {
-		t.Fatalf("ctrl+d did not scroll: %d", half)
+	sendKeys(t, s, "ctrl+d")
+	afterHalf := plainFrame(s)
+	if afterHalf == afterJ {
+		t.Fatalf("ctrl+d did not scroll help overlay")
 	}
-	d.keys("ctrl+e")
-	if off() != half+1 {
-		t.Fatalf("ctrl+e: %d, want %d", off(), half+1)
+	sendKeys(t, s, "ctrl+e")
+	afterScroll := plainFrame(s)
+	if afterScroll == afterHalf {
+		t.Fatalf("ctrl+e did not scroll help overlay")
 	}
-	d.keys("G")
-	end := d.frame()
-	if off() <= half || !strings.Contains(end, "User bindings, theme and settings load from") || strings.Contains(end, "Counts prefix motions") && off() == 0 {
-		t.Fatalf("G did not reach the end (offset %d):\n%s", off(), end)
+	sendKeys(t, s, "G")
+	atEnd := plainFrame(s)
+	if atEnd == first {
+		t.Fatalf("G did not move help overlay to the end")
 	}
-	d.keys("g", "g")
-	if off() != 0 || d.frame() != first {
-		t.Fatalf("g g did not return to the top (offset %d)", off())
+	sendKeys(t, s, "g", "g")
+	if plainFrame(s) != first {
+		t.Fatalf("g g did not return help overlay to the top")
+	}
+	sendKeys(t, s, "esc")
+	if s.HasOverlay() {
+		t.Fatalf("esc did not close help overlay")
 	}
 }

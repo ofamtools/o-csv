@@ -1,0 +1,195 @@
+[
+  {
+    "kind": "setting",
+    "id": "edit",
+    "properties": {
+      "id": "edit",
+      "value": false,
+      "type": "bool",
+      "choices": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "setting",
+    "id": "matchMode",
+    "properties": {
+      "id": "matchMode",
+      "value": "substring",
+      "type": "enum",
+      "choices": [
+        "substring",
+        "fuzzy",
+        "regex"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "setting",
+    "id": "detailRatio",
+    "properties": {
+      "id": "detailRatio",
+      "value": 0.6,
+      "type": "number",
+      "choices": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "setting",
+    "id": "stackWidth",
+    "properties": {
+      "id": "stackWidth",
+      "value": 100,
+      "type": "number",
+      "choices": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "setting",
+    "id": "clipboard",
+    "properties": {
+      "id": "clipboard",
+      "value": true,
+      "type": "bool",
+      "choices": []
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "setting",
+    "id": "show.layout",
+    "properties": {
+      "id": "show.layout",
+      "value": "split",
+      "type": "enum",
+      "choices": [
+        "split",
+        "compact"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "setting",
+    "id": "trail.placement",
+    "properties": {
+      "id": "trail.placement",
+      "value": "header",
+      "type": "enum",
+      "choices": [
+        "header",
+        "title",
+        "off"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  }
+]

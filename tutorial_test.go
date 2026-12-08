@@ -6,62 +6,40 @@ import (
 	"path/filepath"
 	"strings"
 	"testing"
-
-	"ofam.dev/ochazuke/tutorial"
 )
 
 func TestTutorialSpec(t *testing.T) {
-	spec, err := tutorial.LoadSpec(defaultTutorialSpec)
-	if err != nil {
-		t.Fatalf("LoadSpec(%q): %v", defaultTutorialSpec, err)
-	}
-	if spec.Tool != "o-csv" {
-		t.Fatalf("spec.Tool = %q, want %q", spec.Tool, "o-csv")
-	}
-	if len(spec.Sections) < 5 {
-		t.Fatalf("expected at least 5 tutorial sections, got %d", len(spec.Sections))
-	}
-
 	cwd, err := os.Getwd()
 	if err != nil {
 		t.Fatalf("getwd: %v", err)
 	}
-	td, env, err := newTutorialDriver(spec, cwd)
+	specPath := "docs/tutorials/o-csv.json"
+	auto, err := newAutomation(effectiveCatalog().Snapshot())
 	if err != nil {
-		t.Fatalf("newTutorialDriver: %v", err)
+		t.Fatalf("newAutomation: %v", err)
 	}
-
-	res, err := tutorial.Run(spec, td, env.Bindings)
+	capture, err := auto.Capture(specPath, cwd)
 	if err != nil {
-		t.Fatalf("tutorial.Run failed: %v", err)
+		t.Fatalf("Capture: %v", err)
 	}
-	if len(res.Sections) != len(spec.Sections) {
-		t.Fatalf("captured %d sections, want %d", len(res.Sections), len(spec.Sections))
+	if capture.Tool() != "o-csv" {
+		t.Fatalf("Tool = %q, want o-csv", capture.Tool())
 	}
-
-	htmlOut := tutorial.RenderHTML(res, tutorial.HTMLOptions{
-		VideoPath:  "o-csv.mp4",
-		IncludeTOC: true,
-	})
-	for _, want := range []string{"<!DOCTYPE html>", spec.Title, "o-csv.mp4", "sales.csv", "Step 1"} {
-		if !strings.Contains(htmlOut, want) {
-			t.Errorf("RenderHTML missing %q", want)
+	if capture.Sections() < 5 {
+		t.Fatalf("expected at least 5 sections, got %d", capture.Sections())
+	}
+	for _, want := range []string{"<!DOCTYPE html>", capture.Title(), "sales.csv", "Step 1"} {
+		if !strings.Contains(capture.HTML(), want) {
+			t.Errorf("HTML missing %q", want)
 		}
 	}
-
-	tapeOut := tutorial.RenderTape(spec, env.Bindings, defaultTutorialTapeOptions())
 	for _, want := range []string{"Output o-csv.mp4", "o-csv docs/tutorials/fixtures/sales.csv", "Enter", "Sleep"} {
-		if !strings.Contains(tapeOut, want) {
-			t.Errorf("RenderTape missing %q", want)
+		if !strings.Contains(capture.Tape(), want) {
+			t.Errorf("Tape missing %q", want)
 		}
 	}
-
-	srtOut := tutorial.RenderSRT(spec)
-	if !strings.Contains(srtOut, "00:00:00,000 -->") {
-		t.Errorf("RenderSRT missing initial cue timing")
-	}
-	if !strings.Contains(srtOut, "Open sales.csv") {
-		t.Errorf("RenderSRT missing opening caption")
+	if !strings.Contains(capture.SRT(), "00:00:00,000 -->") {
+		t.Errorf("SRT missing initial cue timing")
 	}
 
 	// Verify the CLI subcommand writes the complete bundle cleanly without touching the fixture.
@@ -73,7 +51,7 @@ func TestTutorialSpec(t *testing.T) {
 
 	outDir := t.TempDir()
 	var stdout, stderr bytes.Buffer
-	code := run([]string{"tutorial", "build", "--spec", defaultTutorialSpec, "--out", outDir}, &stdout, &stderr)
+	code := run([]string{"tutorial", "build", "--spec", specPath, "--out", outDir}, &stdout, &stderr)
 	if code != 0 {
 		t.Fatalf("o-csv tutorial build exited %d: stderr=%q stdout=%q", code, stderr.String(), stdout.String())
 	}

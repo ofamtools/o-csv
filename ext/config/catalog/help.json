@@ -1,0 +1,200 @@
+[
+  {
+    "kind": "help",
+    "id": "normal",
+    "properties": {
+      "mode": "normal",
+      "title": "Grid",
+      "scopes": [
+        "row",
+        "grid",
+        "app"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "help",
+    "id": "input",
+    "properties": {
+      "mode": "input",
+      "title": "Filter input (/ or f)",
+      "scopes": [
+        "grid",
+        "app"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "help",
+    "id": "palette",
+    "properties": {
+      "mode": "palette",
+      "title": "Command palette (:)",
+      "scopes": [
+        "palette",
+        "app"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "help",
+    "id": "files",
+    "properties": {
+      "mode": "files",
+      "title": "File picker (ctrl+o)",
+      "scopes": [
+        "pathpicker.file",
+        "files",
+        "app"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "help",
+    "id": "form",
+    "properties": {
+      "mode": "form",
+      "title": "Row form (i / e)",
+      "scopes": [
+        "form",
+        "app"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "help",
+    "id": "help",
+    "properties": {
+      "mode": "help",
+      "title": "Help",
+      "scopes": [
+        "help",
+        "app"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "help",
+    "id": "notes",
+    "properties": {
+      "lines": [
+        "Counts prefix motions: 10j, 3l, 5G. 0 is a motion only while no count is pending.",
+        "ctrl+m is distinct from enter only on terminals with the kitty keyboard protocol;",
+        "elsewhere use alt+m, tab in inputs, or : filter.mode.cycle.",
+        "User catalog definitions load from $XDG_CONFIG_HOME/o-csv or ~/.config/o-csv."
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  }
+]

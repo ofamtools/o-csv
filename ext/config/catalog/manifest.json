@@ -1,0 +1,73 @@
+[
+  {
+    "kind": "manifest",
+    "id": "o-csv",
+    "properties": {
+      "name": "o-csv",
+      "version": "$version",
+      "schemas": [
+        {
+          "kind": "csv.row",
+          "title": "Row",
+          "plural": "Rows",
+          "defaultColumns": [
+            "row",
+            "file"
+          ],
+          "summaryField": "row",
+          "fields": [
+            {
+              "name": "row",
+              "type": "int",
+              "description": "1-based row number"
+            },
+            {
+              "name": "file",
+              "type": "path",
+              "description": "Source CSV/TSV/PSV file"
+            }
+          ]
+        }
+      ],
+      "commands": [
+        {
+          "id": "csv.show",
+          "description": "Filter, sort, and print rows",
+          "tags": [
+            "read"
+          ]
+        },
+        {
+          "id": "csv.columns",
+          "description": "List columns and inferred types",
+          "tags": [
+            "read"
+          ]
+        },
+        {
+          "id": "csv.stats",
+          "description": "Summarize statistics per column",
+          "tags": [
+            "read"
+          ]
+        }
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  }
+]

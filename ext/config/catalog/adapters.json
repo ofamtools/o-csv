@@ -1,0 +1,2562 @@
+[
+  {
+    "kind": "adapter",
+    "id": "filter.all",
+    "properties": {
+      "id": "filter.all",
+      "description": "Filter rows across all columns",
+      "implementation": "filter.all"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "filter.column",
+    "properties": {
+      "id": "filter.column",
+      "description": "Filter rows by the active column",
+      "implementation": "filter.column"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "filter.mode.cycle",
+    "properties": {
+      "id": "filter.mode.cycle",
+      "description": "Cycle the filter match mode: substring, fuzzy, regex",
+      "implementation": "filter.mode.cycle"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "filter.clear",
+    "properties": {
+      "id": "filter.clear",
+      "description": "Clear the filter",
+      "implementation": "filter.clear"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "sort.cycle",
+    "properties": {
+      "id": "sort.cycle",
+      "description": "Sort by the active column: ascending, descending, file order",
+      "implementation": "sort.cycle"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "group.toggle",
+    "properties": {
+      "id": "group.toggle",
+      "description": "Group rows by the active column (again: ungroup)",
+      "implementation": "group.toggle"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "group.collapse",
+    "properties": {
+      "id": "group.collapse",
+      "description": "Collapse or expand the focused group",
+      "implementation": "group.collapse"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "column.hide",
+    "properties": {
+      "id": "column.hide",
+      "description": "Hide the active column",
+      "implementation": "column.hide"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "column.show.all",
+    "properties": {
+      "id": "column.show.all",
+      "description": "Show all hidden columns",
+      "implementation": "column.show.all"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "detail.toggle",
+    "properties": {
+      "id": "detail.toggle",
+      "description": "Show or hide the row detail pane",
+      "implementation": "detail.toggle"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "split.grow",
+    "properties": {
+      "id": "split.grow",
+      "description": "Widen the grid next to the detail pane",
+      "implementation": "split.grow"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "split.shrink",
+    "properties": {
+      "id": "split.shrink",
+      "description": "Narrow the grid next to the detail pane",
+      "implementation": "split.shrink"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "split.reset",
+    "properties": {
+      "id": "split.reset",
+      "description": "Reset the detail split",
+      "implementation": "split.reset"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "detail.scroll.down",
+    "properties": {
+      "id": "detail.scroll.down",
+      "description": "Scroll the row detail pane down",
+      "implementation": "detail.scroll.down"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "detail.scroll.up",
+    "properties": {
+      "id": "detail.scroll.up",
+      "description": "Scroll the row detail pane up",
+      "implementation": "detail.scroll.up"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "yank.cell",
+    "properties": {
+      "id": "yank.cell",
+      "description": "Copy the active cell",
+      "implementation": "yank.cell"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "yank.row",
+    "properties": {
+      "id": "yank.row",
+      "description": "Copy the focused row as CSV (hidden columns included)",
+      "implementation": "yank.row"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "file.open",
+    "properties": {
+      "id": "file.open",
+      "description": "Browse for a CSV, TSV or PSV file to open",
+      "implementation": "file.open"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "palette.open",
+    "properties": {
+      "id": "palette.open",
+      "description": "Open the command palette",
+      "implementation": "palette.open"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "help.open",
+    "properties": {
+      "id": "help.open",
+      "description": "Show the active key bindings",
+      "implementation": "help.open"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "edit.toggle",
+    "properties": {
+      "id": "edit.toggle",
+      "description": "Toggle edit interaction mode",
+      "implementation": "edit.toggle"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "edit.row",
+    "properties": {
+      "id": "edit.row",
+      "description": "Edit the focused row in a form",
+      "implementation": "edit.row"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "edit.insert",
+    "properties": {
+      "id": "edit.insert",
+      "description": "Insert a blank row below the focused row",
+      "implementation": "edit.insert"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "edit.delete",
+    "properties": {
+      "id": "edit.delete",
+      "description": "Delete the focused row",
+      "implementation": "edit.delete"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "edit.upper",
+    "properties": {
+      "id": "edit.upper",
+      "description": "Upper-case the active cell",
+      "implementation": "edit.upper"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "edit.lower",
+    "properties": {
+      "id": "edit.lower",
+      "description": "Lower-case the active cell",
+      "implementation": "edit.lower"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "edit.title",
+    "properties": {
+      "id": "edit.title",
+      "description": "Title-case the active cell",
+      "implementation": "edit.title"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "history.undo",
+    "properties": {
+      "id": "history.undo",
+      "description": "Undo the last change",
+      "implementation": "history.undo"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "history.redo",
+    "properties": {
+      "id": "history.redo",
+      "description": "Redo the last undone change",
+      "implementation": "history.redo"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "file.save",
+    "properties": {
+      "id": "file.save",
+      "description": "Save the file (atomic; keeps delimiter and header)",
+      "implementation": "file.save"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "app.close",
+    "properties": {
+      "id": "app.close",
+      "description": "Quit (asks again when edits are unsaved)",
+      "implementation": "app.close"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "input.insert",
+    "properties": {
+      "id": "input.insert",
+      "description": "Type into the filter",
+      "implementation": "input.insert"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "input.backspace",
+    "properties": {
+      "id": "input.backspace",
+      "description": "Delete the character before the cursor",
+      "implementation": "input.backspace"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "input.accept",
+    "properties": {
+      "id": "input.accept",
+      "description": "Keep the filter and return to the grid",
+      "implementation": "input.accept"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "input.cancel",
+    "properties": {
+      "id": "input.cancel",
+      "description": "Clear the filter and return to the grid",
+      "implementation": "input.cancel"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "palette.insert",
+    "properties": {
+      "id": "palette.insert",
+      "description": "Type into the palette query",
+      "implementation": "palette.insert"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "palette.backspace",
+    "properties": {
+      "id": "palette.backspace",
+      "description": "Delete the last query character",
+      "implementation": "palette.backspace"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "palette.close",
+    "properties": {
+      "id": "palette.close",
+      "description": "Close the palette",
+      "implementation": "palette.close"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "picker.confirm",
+    "properties": {
+      "id": "picker.confirm",
+      "description": "Run the highlighted command",
+      "implementation": "picker.confirm"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "picker.mode.cycle",
+    "properties": {
+      "id": "picker.mode.cycle",
+      "description": "Cycle the match mode",
+      "implementation": "picker.mode.cycle"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "files.insert",
+    "properties": {
+      "id": "files.insert",
+      "description": "Type into the file filter",
+      "implementation": "files.insert"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "files.backspace",
+    "properties": {
+      "id": "files.backspace",
+      "description": "Delete a filter character, or go to the parent directory",
+      "implementation": "files.backspace"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "files.close",
+    "properties": {
+      "id": "files.close",
+      "description": "Close the file picker",
+      "implementation": "files.close"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "pathpicker.open",
+    "properties": {
+      "id": "pathpicker.open",
+      "description": "Open the highlighted directory or file",
+      "implementation": "pathpicker.open"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "pathpicker.parent",
+    "properties": {
+      "id": "pathpicker.parent",
+      "description": "Go to the parent directory",
+      "implementation": "pathpicker.parent"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "pathpicker.hidden.toggle",
+    "properties": {
+      "id": "pathpicker.hidden.toggle",
+      "description": "Show or hide dotfiles",
+      "implementation": "pathpicker.hidden.toggle"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "pathpicker.preview.toggle",
+    "properties": {
+      "id": "pathpicker.preview.toggle",
+      "description": "Show or hide the preview",
+      "implementation": "pathpicker.preview.toggle"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "pathpicker.mode.cycle",
+    "properties": {
+      "id": "pathpicker.mode.cycle",
+      "description": "Cycle the match mode",
+      "implementation": "pathpicker.mode.cycle"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "help.close",
+    "properties": {
+      "id": "help.close",
+      "description": "Close help",
+      "implementation": "help.close"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "form.insert",
+    "properties": {
+      "id": "form.insert",
+      "description": "Type into the field",
+      "implementation": "form.insert"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "form.backspace",
+    "properties": {
+      "id": "form.backspace",
+      "description": "Delete the last character",
+      "implementation": "form.backspace"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "form.clear",
+    "properties": {
+      "id": "form.clear",
+      "description": "Clear the field",
+      "implementation": "form.clear"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "form.submit",
+    "properties": {
+      "id": "form.submit",
+      "description": "Apply the row",
+      "implementation": "form.submit"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "form.cancel",
+    "properties": {
+      "id": "form.cancel",
+      "description": "Discard the form",
+      "implementation": "form.cancel"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "clipboard.done",
+    "properties": {
+      "id": "clipboard.done",
+      "description": "Clipboard copy finished",
+      "implementation": "clipboard.done"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "input.line.start",
+    "properties": {
+      "id": "input.line.start",
+      "description": "Move cursor to the start of the line",
+      "implementation": "input.line.start"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "input.line.end",
+    "properties": {
+      "id": "input.line.end",
+      "description": "Move cursor to the end of the line",
+      "implementation": "input.line.end"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "input.char.left",
+    "properties": {
+      "id": "input.char.left",
+      "description": "Move cursor back one character",
+      "implementation": "input.char.left"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "input.char.right",
+    "properties": {
+      "id": "input.char.right",
+      "description": "Move cursor forward one character",
+      "implementation": "input.char.right"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "input.word.left",
+    "properties": {
+      "id": "input.word.left",
+      "description": "Move cursor back one word",
+      "implementation": "input.word.left"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "input.word.right",
+    "properties": {
+      "id": "input.word.right",
+      "description": "Move cursor forward one word",
+      "implementation": "input.word.right"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "input.delete.char",
+    "properties": {
+      "id": "input.delete.char",
+      "description": "Delete the character under the cursor",
+      "implementation": "input.delete.char"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "input.kill.word.back",
+    "properties": {
+      "id": "input.kill.word.back",
+      "description": "Delete the word before the cursor into the kill ring",
+      "implementation": "input.kill.word.back"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "input.kill.word.forward",
+    "properties": {
+      "id": "input.kill.word.forward",
+      "description": "Delete the word after the cursor into the kill ring",
+      "implementation": "input.kill.word.forward"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "input.kill.line.back",
+    "properties": {
+      "id": "input.kill.line.back",
+      "description": "Delete from the cursor to the start of the line",
+      "implementation": "input.kill.line.back"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "input.kill.line.forward",
+    "properties": {
+      "id": "input.kill.line.forward",
+      "description": "Delete from the cursor to the end of the line",
+      "implementation": "input.kill.line.forward"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "input.transpose",
+    "properties": {
+      "id": "input.transpose",
+      "description": "Transpose the two characters before the cursor",
+      "implementation": "input.transpose"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "input.yank.kill",
+    "properties": {
+      "id": "input.yank.kill",
+      "description": "Insert the last killed text at the cursor",
+      "implementation": "input.yank.kill"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.left",
+    "properties": {
+      "id": "motion.left",
+      "description": "Move left",
+      "implementation": "motion.left"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.down",
+    "properties": {
+      "id": "motion.down",
+      "description": "Move down",
+      "implementation": "motion.down"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.up",
+    "properties": {
+      "id": "motion.up",
+      "description": "Move up",
+      "implementation": "motion.up"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.right",
+    "properties": {
+      "id": "motion.right",
+      "description": "Move right",
+      "implementation": "motion.right"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.word.next",
+    "properties": {
+      "id": "motion.word.next",
+      "description": "Next word",
+      "implementation": "motion.word.next"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.word.prev",
+    "properties": {
+      "id": "motion.word.prev",
+      "description": "Previous word",
+      "implementation": "motion.word.prev"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.word.end",
+    "properties": {
+      "id": "motion.word.end",
+      "description": "End of word",
+      "implementation": "motion.word.end"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.block.next",
+    "properties": {
+      "id": "motion.block.next",
+      "description": "Next block",
+      "implementation": "motion.block.next"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.block.prev",
+    "properties": {
+      "id": "motion.block.prev",
+      "description": "Previous block",
+      "implementation": "motion.block.prev"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.group.next",
+    "properties": {
+      "id": "motion.group.next",
+      "description": "Next group",
+      "implementation": "motion.group.next"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.group.prev",
+    "properties": {
+      "id": "motion.group.prev",
+      "description": "Previous group",
+      "implementation": "motion.group.prev"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.top",
+    "properties": {
+      "id": "motion.top",
+      "description": "Go to top",
+      "implementation": "motion.top"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.bottom",
+    "properties": {
+      "id": "motion.bottom",
+      "description": "Go to bottom",
+      "implementation": "motion.bottom"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.start",
+    "properties": {
+      "id": "motion.start",
+      "description": "Go to start",
+      "implementation": "motion.start"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.end",
+    "properties": {
+      "id": "motion.end",
+      "description": "Go to end",
+      "implementation": "motion.end"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.page.down",
+    "properties": {
+      "id": "motion.page.down",
+      "description": "Page down",
+      "implementation": "motion.page.down"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.page.up",
+    "properties": {
+      "id": "motion.page.up",
+      "description": "Page up",
+      "implementation": "motion.page.up"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.half.down",
+    "properties": {
+      "id": "motion.half.down",
+      "description": "Half page down",
+      "implementation": "motion.half.down"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.half.up",
+    "properties": {
+      "id": "motion.half.up",
+      "description": "Half page up",
+      "implementation": "motion.half.up"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.scroll.down",
+    "properties": {
+      "id": "motion.scroll.down",
+      "description": "Scroll viewport down",
+      "implementation": "motion.scroll.down"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "motion.scroll.up",
+    "properties": {
+      "id": "motion.scroll.up",
+      "description": "Scroll viewport up",
+      "implementation": "motion.scroll.up"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "page.prev",
+    "properties": {
+      "id": "page.prev",
+      "description": "Previous page",
+      "implementation": "page.prev"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "page.next",
+    "properties": {
+      "id": "page.next",
+      "description": "Next page",
+      "implementation": "page.next"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "count.push",
+    "properties": {
+      "id": "count.push",
+      "description": "Accumulate motion count",
+      "implementation": "count.push"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "selection.follow",
+    "properties": {
+      "id": "selection.follow",
+      "description": "Synchronize the selected location from native navigation",
+      "adapter": "selection.follow",
+      "implementation": "selection.follow"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "host.start",
+    "properties": {
+      "id": "host.start",
+      "description": "Start the application with process streams",
+      "adapter": "host.start",
+      "implementation": "host.start"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "host.run",
+    "properties": {
+      "id": "host.run",
+      "description": "Run the application with supplied streams",
+      "adapter": "host.run",
+      "implementation": "host.run"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "codec.delimited",
+    "properties": {
+      "id": "codec.delimited",
+      "description": "Decode and encode delimited data",
+      "adapter": "codec.delimited",
+      "implementation": "codec.delimited"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "codec.json",
+    "properties": {
+      "id": "codec.json",
+      "description": "Encode JSON records",
+      "adapter": "codec.json",
+      "implementation": "codec.json"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "codec.markdown",
+    "properties": {
+      "id": "codec.markdown",
+      "description": "Encode a Markdown table",
+      "adapter": "codec.markdown",
+      "implementation": "codec.markdown"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "codec.table",
+    "properties": {
+      "id": "codec.table",
+      "description": "Encode a plain table",
+      "adapter": "codec.table",
+      "implementation": "codec.table"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "matcher.substring",
+    "properties": {
+      "id": "matcher.substring",
+      "description": "Case-insensitive substring matching",
+      "adapter": "matcher.substring",
+      "implementation": "matcher.substring"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "matcher.fuzzy",
+    "properties": {
+      "id": "matcher.fuzzy",
+      "description": "Fuzzy text matching",
+      "adapter": "matcher.fuzzy",
+      "implementation": "matcher.fuzzy"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "adapter",
+    "id": "matcher.regex",
+    "properties": {
+      "id": "matcher.regex",
+      "description": "Regular expression matching",
+      "adapter": "matcher.regex",
+      "implementation": "matcher.regex"
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  }
+]

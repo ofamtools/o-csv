@@ -1,0 +1,491 @@
+[
+  {
+    "kind": "noun",
+    "id": "noun",
+    "properties": {
+      "id": "noun",
+      "title": "Noun",
+      "properties": [
+        "id",
+        "kind",
+        "properties"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "noun",
+    "id": "page",
+    "properties": {
+      "id": "page",
+      "title": "Page",
+      "properties": [
+        "id",
+        "kind",
+        "properties"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "noun",
+    "id": "verb",
+    "properties": {
+      "id": "verb",
+      "title": "Verb",
+      "properties": [
+        "id",
+        "kind",
+        "properties"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "noun",
+    "id": "binding",
+    "properties": {
+      "id": "binding",
+      "title": "Binding",
+      "properties": [
+        "id",
+        "kind",
+        "properties"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "noun",
+    "id": "trait",
+    "properties": {
+      "id": "trait",
+      "title": "Trait",
+      "properties": [
+        "id",
+        "kind",
+        "properties"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "noun",
+    "id": "component",
+    "properties": {
+      "id": "component",
+      "title": "Component",
+      "properties": [
+        "id",
+        "kind",
+        "properties"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "noun",
+    "id": "setting",
+    "properties": {
+      "id": "setting",
+      "title": "Setting",
+      "properties": [
+        "id",
+        "kind",
+        "properties"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "noun",
+    "id": "mode",
+    "properties": {
+      "id": "mode",
+      "title": "Mode",
+      "properties": [
+        "id",
+        "kind",
+        "properties"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "noun",
+    "id": "route",
+    "properties": {
+      "id": "route",
+      "title": "Route",
+      "properties": [
+        "id",
+        "kind",
+        "properties"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "noun",
+    "id": "field",
+    "properties": {
+      "id": "field",
+      "title": "Field",
+      "properties": [
+        "id",
+        "kind",
+        "properties"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "noun",
+    "id": "theme",
+    "properties": {
+      "id": "theme",
+      "title": "Theme",
+      "properties": [
+        "id",
+        "kind",
+        "properties"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "noun",
+    "id": "adapter",
+    "properties": {
+      "id": "adapter",
+      "title": "Adapter",
+      "properties": [
+        "id",
+        "kind",
+        "properties"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "noun",
+    "id": "help",
+    "properties": {
+      "id": "help",
+      "title": "Help",
+      "properties": [
+        "id",
+        "kind",
+        "properties"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "noun",
+    "id": "schema",
+    "properties": {
+      "id": "schema",
+      "title": "Schema",
+      "properties": [
+        "id",
+        "kind",
+        "properties"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "noun",
+    "id": "form",
+    "properties": {
+      "id": "form",
+      "title": "Form",
+      "properties": [
+        "id",
+        "kind",
+        "properties"
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  },
+  {
+    "kind": "schema",
+    "id": "csv.row",
+    "properties": {
+      "kind": "csv.row",
+      "title": "Row",
+      "plural": "Rows",
+      "defaultColumns": [
+        "row",
+        "file"
+      ],
+      "summaryField": "row",
+      "fields": [
+        {
+          "name": "row",
+          "label": "Row",
+          "type": "string",
+          "storageRole": "identity",
+          "storageKey": "id"
+        },
+        {
+          "name": "kind",
+          "label": "Kind",
+          "type": "string",
+          "storageRole": "identity",
+          "storageKey": "kind",
+          "default": "csv.row"
+        },
+        {
+          "name": "file",
+          "label": "File",
+          "type": "path",
+          "storageRole": "source",
+          "storageKey": "path"
+        }
+      ]
+    },
+    "metadata": [
+      {
+        "name": "id",
+        "label": "ID",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "id"
+      },
+      {
+        "name": "record.kind",
+        "label": "Record kind",
+        "type": "string",
+        "storageRole": "identity",
+        "storageKey": "kind"
+      }
+    ]
+  }
+]
