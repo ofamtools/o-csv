@@ -3,6 +3,7 @@ package workspace
 import (
 	"fmt"
 	"ofam.dev/o-csv/subsystems/values"
+	"path/filepath"
 )
 
 type Session struct {
@@ -99,7 +100,11 @@ func (s *Session) statusLine() string {
 	if s.status != "" {
 		msg = " · " + s.status
 	}
-	return fmt.Sprintf("o-csv · %s · %d/%d rows · row %d/%d · col %d/%d%s%s", s.buffer.Source().Path(), matched, total, min(s.row+1, matched), matched, min(s.column+1, cols), cols, state, msg)
+	name := s.buffer.Source().Path()
+	if base := filepath.Base(name); base != "" && base != "." {
+		name = base
+	}
+	return fmt.Sprintf("o-csv · %s · %d/%d rows · row %d/%d · col %d/%d%s%s", name, matched, total, min(s.row+1, matched), matched, min(s.column+1, cols), cols, state, msg)
 }
 func (s *Session) Open(page values.Page) error    { return s.runtime.Open(page) }
 func (s *Session) Close() error                   { return s.runtime.Close() }
