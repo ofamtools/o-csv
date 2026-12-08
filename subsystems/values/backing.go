@@ -63,7 +63,7 @@ func (b *rowBacking) applyProperties(change Change, forward bool) error {
 	for _, ref := range change.Refs() {
 		lookup := ref
 		if !forward {
-			lookup = NewRecord(ref, change.Forward()).Ref()
+			lookup = NewRecord(ref, b.columns.Bind(change.Forward())).Ref()
 		}
 		id := NewRowID(lookup.ID())
 		record, ok := b.records[id]

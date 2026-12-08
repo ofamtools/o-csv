@@ -19,9 +19,6 @@ func (c Change) Refs() []Ref              { return cloneValues(c.refs) }
 func (c Change) BeforeRevision() Revision { return c.beforeRevision }
 func (c Change) AfterRevision() Revision  { return c.afterRevision }
 func (c Change) Rows() []RowChange        { return cloneValues(c.rows) }
-func (c Change) Compose(other Change) Change {
-	return Change{before: append(cloneProperties(c.before), other.Reverse()...), after: append(cloneProperties(c.after), other.Forward()...), refs: append(cloneValues(c.refs), other.Refs()...), beforeRevision: c.beforeRevision, afterRevision: other.AfterRevision(), rows: append(cloneValues(c.rows), other.Rows()...)}
-}
 
 // RowChange is an identity-preserving record replacement; absence expresses insertion or deletion.
 type RowChange struct {

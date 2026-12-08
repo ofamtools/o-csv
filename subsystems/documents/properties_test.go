@@ -26,7 +26,7 @@ func TestUniversalPropertyChangesAndCSVProjection(t *testing.T) {
 		if !ok {
 			t.Fatal("missing current row")
 		}
-		if _, err := b.Apply(values.NewChange([]values.Property{p}, []values.Property{p.Bind(next[index])}, []values.Ref{record.Ref()}, b.Revision(), b.NextRevision())); err != nil {
+		if _, err := b.Apply(values.NewChange([]values.Property{p}, []values.Property{values.NewProperty(p.ID(), p.Label(), p.Kind(), next[index])}, []values.Ref{record.Ref()}, b.Revision(), b.NextRevision())); err != nil {
 			t.Fatal(err)
 		}
 		if index == 0 {

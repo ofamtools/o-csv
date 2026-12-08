@@ -67,3 +67,16 @@ func ColumnLetter(index int) string {
 	}
 	return out
 }
+
+// Bind projects input values through the existing schema descriptors.
+func (c Columns) Bind(properties []Property) []Property {
+	out := make([]Property, len(properties))
+	for i, p := range properties {
+		schema, ok := c.ByID(NewColumnID(p.ID()))
+		if ok {
+			p = schema.Bind(p.Value())
+		}
+		out[i] = p
+	}
+	return out
+}
